@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 480">
+  <defs>
+    <radialGradient id="hgl" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#4a68c0" stop-opacity=".55"/><stop offset="1" stop-color="#2a4799" stop-opacity=".08"/></radialGradient>
+    <clipPath id="hgc"><circle cx="330" cy="200" r="175"/></clipPath>
+    <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef2fb"/></linearGradient>
+  </defs>
+  <!-- globe: international -->
+  <circle cx="330" cy="200" r="175" fill="url(#hgl)"/>
+  <g clip-path="url(#hgc)" fill="none" stroke="#ffffff" stroke-opacity=".13" stroke-width="1.2">
+    <ellipse cx="330" cy="200" rx="175" ry="60"/><ellipse cx="330" cy="200" rx="175" ry="120"/>
+    <path d="M155 200h350M330 25v350"/>
+    <ellipse cx="330" cy="200" rx="60" ry="175"/><ellipse cx="330" cy="200" rx="120" ry="175"/>
+  </g>
+  <circle cx="330" cy="200" r="175" fill="none" stroke="#e8a83e" stroke-opacity=".45" stroke-width="1.5"/>
+  <!-- location pins on the globe -->
+  <g fill="#e8a83e">
+    <path d="M196 92c0-7 5-12 11-12s11 5 11 12c0 9-11 19-11 19s-11-10-11-19z"/><circle cx="207" cy="92" r="4" fill="#16285e"/>
+    <path d="M452 70c0-6 4-10 9-10s9 4 9 10c0 7-9 15-9 15s-9-8-9-15z"/><circle cx="461" cy="70" r="3.2" fill="#16285e"/>
+    <path d="M478 262c0-6 4-10 9-10s9 4 9 10c0 7-9 15-9 15s-9-8-9-15z"/><circle cx="487" cy="262" r="3.2" fill="#16285e"/>
+  </g>
+
+  <!-- presentation screen on stand -->
+  <g>
+    <path d="M300 246l-26 96M440 246l26 96M370 246v86" stroke="#c3cde9" stroke-width="6" stroke-linecap="round"/>
+    <rect x="236" y="96" width="268" height="158" rx="12" fill="url(#scr)"/>
+    <rect x="236" y="96" width="268" height="158" rx="12" fill="none" stroke="#c3cde9" stroke-width="3"/>
+    <!-- title lines -->
+    <rect x="258" y="116" width="96" height="9" rx="4.5" fill="#16285e"/>
+    <rect x="258" y="132" width="62" height="7" rx="3.5" fill="#c3cde9"/>
+    <!-- bar chart -->
+    <g fill="#2a4799">
+      <rect x="262" y="206" width="20" height="30" rx="3"/>
+      <rect x="292" y="192" width="20" height="44" rx="3"/>
+      <rect x="322" y="176" width="20" height="60" rx="3"/>
+      <rect x="352" y="156" width="20" height="80" rx="3" fill="#e8a83e"/>
+    </g>
+    <path d="M258 238h124" stroke="#c3cde9" stroke-width="2"/>
+    <!-- donut -->
+    <circle cx="446" cy="186" r="30" fill="none" stroke="#dfe6f7" stroke-width="12"/>
+    <circle cx="446" cy="186" r="30" fill="none" stroke="#2a4799" stroke-width="12" stroke-dasharray="132 189" transform="rotate(-90 446 186)"/>
+    <circle cx="446" cy="186" r="30" fill="none" stroke="#e8a83e" stroke-width="12" stroke-dasharray="34 189" stroke-dashoffset="-132" transform="rotate(-90 446 186)"/>
+    <rect x="408" y="124" width="76" height="7" rx="3.5" fill="#c3cde9"/>
+  </g>
+
+  <!-- trainer -->
+  <g>
+    <path d="M150 330l-6 92h18l10-74zM178 330l10 92h18l-6-92z" fill="#0e1a3c"/>
+    <path d="M140 222c0-18 14-30 32-30h4c18 0 32 12 32 30v114h-68z" fill="#1d3576"/>
+    <path d="M164 194l10 26 10-26z" fill="#ffffff"/>
+    <path d="M171 205l3 30 3-30-3-4z" fill="#e8a83e"/>
+    <path d="M200 214c14 0 30-8 44-40" fill="none" stroke="#1d3576" stroke-width="15" stroke-linecap="round"/>
+    <circle cx="248" cy="166" r="8" fill="#c98f6b"/>
+    <path d="M168 186h12v12h-12z" fill="#c98f6b"/>
+    <circle cx="174" cy="166" r="22" fill="#c98f6b"/>
+    <path d="M152 162c0-15 10-24 22-24s22 9 22 22c-6-6-14-9-24-8-8 1-14 4-20 10z" fill="#2b2420"/>
+    <path d="M142 236c-4 30-2 60 4 78" fill="none" stroke="#1d3576" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="146" cy="318" r="7" fill="#c98f6b"/>
+  </g>
+
+  <!-- participants (seen from behind) -->
+  <g>
+    <!-- participant 1: ghutra -->
+    <path d="M60 480c0-44 22-66 52-66s52 22 52 66z" fill="#ffffff"/>
+    <path d="M78 480c2-30 16-48 34-48s32 18 34 48z" fill="#e9edf5"/>
+    <ellipse cx="112" cy="398" rx="30" ry="32" fill="#ffffff"/>
+    <path d="M84 392c6-22 50-22 56 0" fill="none" stroke="#e1e6f0" stroke-width="2"/>
+    <ellipse cx="112" cy="378" rx="27" ry="8" fill="none" stroke="#1b1b1f" stroke-width="5"/>
+    <!-- participant 2: hijab -->
+    <path d="M212 480c0-46 22-70 54-70s54 24 54 70z" fill="#5d73b3"/>
+    <path d="M232 450c6-24 18-36 34-36s28 12 34 36c-10 8-22 12-34 12s-24-4-34-12z" fill="#4b5f9c"/>
+    <ellipse cx="266" cy="392" rx="30" ry="33" fill="#4b5f9c"/>
+    <!-- participant 3: short hair -->
+    <path d="M368 480c0-42 22-64 52-64s52 22 52 64z" fill="#e8a83e"/>
+    <path d="M408 418h24v14h-24z" fill="#c98f6b"/>
+    <circle cx="420" cy="398" r="27" fill="#2b2420"/>
+    <ellipse cx="393" cy="400" rx="4" ry="7" fill="#c98f6b"/><ellipse cx="447" cy="400" rx="4" ry="7" fill="#c98f6b"/>
+    <!-- participant 4 (partly) -->
+    <path d="M500 480c0-38 18-58 44-58s44 20 44 58z" fill="#1d3576"/>
+    <path d="M534 412h20v14h-20z" fill="#8a5e45"/>
+    <circle cx="544" cy="400" r="24" fill="#1b1b1f"/>
+  </g>
+
+  <!-- excellence badge -->
+  <g transform="translate(58 70)">
+    <path d="M18 44l-12 40 18-10 10 18 8-40zM58 44l12 40-18-10-10 18-8-40z" fill="#c98a22"/>
+    <circle cx="38" cy="38" r="36" fill="#e8a83e"/>
+    <circle cx="38" cy="38" r="28" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2" stroke-dasharray="3 4"/>
+    <path d="M38 20l5.3 10.8 11.9 1.7-8.6 8.4 2 11.9L38 47.2l-10.6 5.6 2-11.9-8.6-8.4 11.9-1.7z" fill="#16285e"/>
+  </g>
+</svg>

@@ -1,0 +1,210 @@
+# لوحة تحكم الموقع (Decap CMS)
+# غيّر السطر repo إلى اسم مستودعك على GitHub بالشكل: اسم-الحساب/اسم-المستودع
+backend:
+  name: github
+  repo: alnamat-training/alnamat-website
+  branch: main
+  commit_messages:
+    update: "تحديث {{slug}} من لوحة التحكم"
+    uploadMedia: "رفع صورة {{path}}"
+
+locale: ar
+site_url: https://www.alnamat-training.com
+display_url: https://www.alnamat-training.com
+logo_url: /assets/img/logo-mark.png
+
+media_folder: src/assets/uploads
+public_folder: /assets/uploads
+
+collections:
+  - name: pages
+    label: صفحات الموقع
+    editor: { preview: false }
+    files:
+      # ---------------------------------------------------------------- settings
+      - name: settings
+        label: الإعدادات العامة وبيانات التواصل
+        file: content/settings.json
+        fields:
+          - { name: site_name, label: اسم الشركة (عربي), widget: string }
+          - { name: site_name_en, label: اسم الشركة (إنجليزي), widget: string }
+          - { name: legal_name, label: الاسم القانوني, widget: string }
+          - { name: tagline, label: الشعار النصي, widget: string }
+          - { name: description, label: وصف مختصر (يظهر في التذييل ومحركات البحث), widget: text }
+          - { name: site_url, label: رابط الموقع, widget: string }
+          - { name: logo, label: الشعار, widget: image }
+          - { name: whatsapp, label: "رقم واتساب (أرقام فقط مع رمز الدولة، مثل 962795144553)", widget: string }
+          - { name: whatsapp_display, label: رقم واتساب كما يظهر, widget: string }
+          - { name: phone, label: "رقم الاتصال الهاتفي (أرقام فقط مع رمز الدولة، مثل 962785702674)", widget: string, required: false }
+          - { name: phone_display, label: رقم الاتصال كما يظهر, widget: string, required: false }
+          - { name: email, label: البريد الإلكتروني, widget: string }
+          - { name: country, label: المقر, widget: string }
+          - { name: founded, label: سنة التأسيس, widget: string }
+          - { name: whatsapp_message, label: الرسالة الجاهزة في واتساب والبريد, widget: text }
+          - { name: footer_note, label: ملاحظة التذييل, widget: string, required: false }
+          - name: social
+            label: حسابات التواصل الاجتماعي (اترك الرابط فارغاً لإخفائه)
+            widget: list
+            required: false
+            fields:
+              - { name: name, label: الاسم, widget: string }
+              - { name: url, label: الرابط, widget: string, required: false }
+
+      # ---------------------------------------------------------------- home
+      - name: home
+        label: الصفحة الرئيسية
+        file: content/home.json
+        fields:
+          - { name: seo_title, label: عنوان الصفحة في محركات البحث, widget: string }
+          - { name: seo_description, label: وصف الصفحة في محركات البحث, widget: text }
+          - { name: hero_kicker, label: السطر الصغير أعلى العنوان, widget: string }
+          - { name: hero_title, label: العنوان الرئيسي, widget: string }
+          - { name: hero_text, label: النص الرئيسي, widget: text }
+          - { name: hero_cta, label: نص الزر الأول, widget: string }
+          - { name: hero_cta2, label: نص الزر الثاني, widget: string }
+          - { name: hero_image, label: "صورة الواجهة (اختيارية — إن تُركت فارغة يظهر الرسم الحالي)", widget: image, required: false }
+          - name: stats
+            label: الأرقام
+            widget: list
+            fields:
+              - { name: value, label: الرقم, widget: string }
+              - { name: label, label: الوصف, widget: string }
+          - { name: features_title, label: عنوان قسم المزايا, widget: string }
+          - name: features
+            label: المزايا
+            widget: list
+            fields:
+              - { name: icon, label: الأيقونة, widget: select, options: [globe, tailor, gov, cert, ai, lead, finance, hr, office, tech, city] }
+              - { name: title, label: العنوان, widget: string }
+              - { name: text, label: النص, widget: text }
+          - { name: ai_title, label: عنوان قسم الذكاء الاصطناعي, widget: string }
+          - { name: ai_text, label: نص قسم الذكاء الاصطناعي, widget: text }
+          - { name: ai_points, label: نقاط قسم الذكاء الاصطناعي, widget: list }
+          - { name: specs_title, label: عنوان قسم التخصصات, widget: string }
+          - { name: specs_text, label: نص قسم التخصصات, widget: text }
+          - { name: dest_title, label: عنوان قسم الوجهات, widget: string }
+          - { name: dest_text, label: نص قسم الوجهات, widget: text }
+          - { name: steps_title, label: عنوان قسم خطوات الطلب, widget: string }
+          - { name: cta_title, label: عنوان شريط الدعوة للتواصل, widget: string }
+          - { name: cta_text, label: نص شريط الدعوة للتواصل, widget: text }
+
+      # ---------------------------------------------------------------- about
+      - name: about
+        label: من نحن
+        file: content/about.json
+        fields:
+          - { name: seo_title, label: عنوان الصفحة في محركات البحث, widget: string }
+          - { name: seo_description, label: وصف الصفحة في محركات البحث, widget: text }
+          - { name: title, label: العنوان, widget: string }
+          - { name: intro, label: المقدمة, widget: text }
+          - { name: body, label: "النص (افصل الفقرات بسطر فارغ)", widget: text }
+          - { name: image, label: صورة (اختيارية), widget: image, required: false }
+          - { name: vision_title, label: عنوان الرؤية, widget: string }
+          - { name: vision, label: الرؤية, widget: text }
+          - { name: mission_title, label: عنوان الرسالة, widget: string }
+          - { name: mission, label: الرسالة, widget: text }
+          - { name: values_title, label: عنوان القيم, widget: string }
+          - name: values
+            label: القيم
+            widget: list
+            fields:
+              - { name: title, label: العنوان, widget: string }
+              - { name: text, label: النص, widget: text }
+          - { name: audience_title, label: عنوان الفئة المستهدفة, widget: string }
+          - { name: audience_text, label: نص الفئة المستهدفة, widget: text }
+
+      # ---------------------------------------------------------------- specializations
+      - name: specializations
+        label: التخصصات
+        file: content/specializations.json
+        fields:
+          - { name: seo_title, label: عنوان الصفحة في محركات البحث, widget: string }
+          - { name: seo_description, label: وصف الصفحة في محركات البحث, widget: text }
+          - { name: title, label: العنوان, widget: string }
+          - { name: intro, label: المقدمة, widget: text }
+          - { name: note, label: ملاحظة أسفل الصفحة, widget: text, required: false }
+          - name: items
+            label: التخصصات
+            widget: list
+            fields:
+              - { name: icon, label: الأيقونة, widget: select, options: [ai, lead, finance, hr, office, tech, city, globe, gov, cert, tailor] }
+              - { name: featured, label: بطاقة مميزة (بلون داكن), widget: boolean, default: false }
+              - { name: title, label: اسم التخصص, widget: string }
+              - { name: text, label: الوصف, widget: text }
+              - name: groups
+                label: التخصصات الفرعية
+                widget: list
+                summary: "{{fields.name}}"
+                fields:
+                  - { name: name, label: اسم التخصص الفرعي, widget: string }
+                  - { name: courses, label: "البرامج (برنامج في كل سطر — أضف (جديد) في نهاية العنوان لإظهار شارة جديد)", widget: list }
+
+      # ---------------------------------------------------------------- destinations
+      - name: destinations
+        label: وجهات التدريب (الدول — تظهر في الصفحة الرئيسية)
+        file: content/destinations.json
+        fields:
+          - name: regions
+            label: المناطق
+            widget: list
+            fields:
+              - { name: name, label: اسم المنطقة, widget: string }
+              - name: countries
+                label: الدول
+                widget: list
+                summary: "{{fields.name}} — {{fields.cities}}"
+                fields:
+                  - { name: name, label: الدولة, widget: string }
+                  - { name: cities, label: المدينة أو المدن, widget: string }
+          - { name: more_title, label: عنوان صندوق الملاحظة, widget: string }
+          - { name: more_text, label: نص صندوق الملاحظة, widget: text }
+
+      # ---------------------------------------------------------------- process
+      - name: process
+        label: صمّم واطلب برنامجك
+        file: content/process.json
+        fields:
+          - { name: seo_title, label: عنوان الصفحة في محركات البحث, widget: string }
+          - { name: seo_description, label: وصف الصفحة في محركات البحث, widget: text }
+          - { name: title, label: العنوان, widget: string }
+          - { name: intro, label: المقدمة, widget: text }
+          - name: steps
+            label: الخطوات
+            widget: list
+            fields:
+              - { name: title, label: العنوان, widget: string }
+              - { name: text, label: النص, widget: text }
+          - { name: after_title, label: عنوان ما بعد الطلب, widget: string }
+          - { name: after_points, label: نقاط ما بعد الطلب, widget: list }
+          - { name: custom_title, label: عنوان جدول المقارنة, widget: string }
+          - name: custom_compare
+            label: جدول المقارنة
+            widget: list
+            fields:
+              - { name: label, label: البند, widget: string }
+              - { name: ours, label: برامجنا, widget: string }
+              - { name: typical, label: الدورات المجدولة, widget: string }
+
+      # ---------------------------------------------------------------- contact
+      - name: contact
+        label: تواصل معنا
+        file: content/contact.json
+        fields:
+          - { name: seo_title, label: عنوان الصفحة في محركات البحث, widget: string }
+          - { name: seo_description, label: وصف الصفحة في محركات البحث, widget: text }
+          - { name: title, label: العنوان, widget: string }
+          - { name: intro, label: المقدمة, widget: text }
+          - { name: checklist_title, label: عنوان قائمة البيانات المطلوبة, widget: string }
+          - { name: checklist, label: البيانات المطلوبة, widget: list }
+
+      # ---------------------------------------------------------------- legal
+      - name: legal
+        label: سياسة الخصوصية وشروط الاستخدام
+        file: content/legal.json
+        fields:
+          - { name: privacy_title, label: عنوان سياسة الخصوصية, widget: string }
+          - { name: privacy_updated, label: تاريخ آخر تحديث للسياسة, widget: string }
+          - { name: privacy, label: "نص سياسة الخصوصية (افصل الفقرات بسطر فارغ)", widget: text }
+          - { name: terms_title, label: عنوان شروط الاستخدام, widget: string }
+          - { name: terms_updated, label: تاريخ آخر تحديث للشروط, widget: string }
+          - { name: terms, label: "نص شروط الاستخدام (افصل الفقرات بسطر فارغ)", widget: text }

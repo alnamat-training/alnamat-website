@@ -1,0 +1,32 @@
+{
+  "site_name": "النمط المتقدم للتدريب",
+  "site_name_en": "The Advanced Style for Training",
+  "legal_name": "شركة النمط المتقدم للتدريب",
+  "tagline": "التميّز في التدريب الدولي",
+  "description": "شركة أردنية متخصصة منذ عام 2010 في تصميم وتنفيذ البرامج التدريبية المخصصة للجهات الحكومية والشركات الخاصة في أكثر من 20 دولة حول العالم.",
+  "site_url": "https://www.alnamat-training.com",
+  "logo": "/assets/img/logo-mark.png",
+  "whatsapp": "962795144553",
+  "phone_display": "00962785702674",
+  "email": "info@alnamat.com",
+  "country": "المملكة الأردنية الهاشمية",
+  "founded": "2010",
+  "whatsapp_message": "السلام عليكم، نرغب في طلب عرض فني ومالي لبرنامج تدريبي.\nالبرنامج:\nالدولة أو المدينة:\nعدد المشاركين:\nالتاريخ المقترح:\nعدد الأيام:\nالجهة:",
+  "footer_note": "جميع الرسوم والصور في هذا الموقع من إنتاج الشركة أو مرخصة لها.",
+  "social": [
+    {
+      "name": "LinkedIn",
+      "url": ""
+    },
+    {
+      "name": "X",
+      "url": ""
+    },
+    {
+      "name": "Instagram",
+      "url": ""
+    }
+  ],
+  "phone": "962785702674",
+  "whatsapp_display": "00962795144553"
+}
