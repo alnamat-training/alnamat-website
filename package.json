@@ -1,0 +1,8 @@
+{
+  "name": "alnamat-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "موقع شركة النمط المتقدم للتدريب",
+  "scripts": { "build": "node build.js" },
+  "license": "UNLICENSED"
+}
